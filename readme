@@ -1,0 +1,5 @@
+1. Run HierarchicalFormer_flow/data_generation/get_finedata.py to get the JSON file of data packets and extract pcap payloads.
+2. Extract statistical features of pcap packets (using tools like CICFlowMeter).
+3. Run HierarchicalFormer_flow/data_generation/get_finetsv.py to generate data.json and tsv files under fine_data.
+4. ET-Bert: Run HierarchicalFormer_flow/et-bert/fine-tuning/run_classifier_mutilhead.py to generate results.
+5. TrafficFormer: Run HierarchicalFormer_flow/fine-tuning/run_classifier_mutilhead.py to generate results.
